@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab3\lab3visitor\bin\Debug\net8.0\lab3visitor.exe
+C:\Users\tolik\source\repos\engilab3\lab3visitor\bin\Debug\net8.0\lab3visitor.deps.json
+C:\Users\tolik\source\repos\engilab3\lab3visitor\bin\Debug\net8.0\lab3visitor.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab3\lab3visitor\bin\Debug\net8.0\lab3visitor.dll
+C:\Users\tolik\source\repos\engilab3\lab3visitor\bin\Debug\net8.0\lab3visitor.pdb
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.dll
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\refint\lab3visitor.dll
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.pdb
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\lab3visitor.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab3\lab3visitor\obj\Debug\net8.0\ref\lab3visitor.dll

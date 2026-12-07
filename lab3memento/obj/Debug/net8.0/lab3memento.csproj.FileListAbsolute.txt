@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab3\lab3memento\bin\Debug\net8.0\lab3memento.exe
+C:\Users\tolik\source\repos\engilab3\lab3memento\bin\Debug\net8.0\lab3memento.deps.json
+C:\Users\tolik\source\repos\engilab3\lab3memento\bin\Debug\net8.0\lab3memento.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab3\lab3memento\bin\Debug\net8.0\lab3memento.dll
+C:\Users\tolik\source\repos\engilab3\lab3memento\bin\Debug\net8.0\lab3memento.pdb
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.dll
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\refint\lab3memento.dll
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.pdb
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\lab3memento.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab3\lab3memento\obj\Debug\net8.0\ref\lab3memento.dll

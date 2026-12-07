@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab3template", "lab3template.csproj", "{06D5516F-D763-47B9-88CD-57AA65EDA15E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{06D5516F-D763-47B9-88CD-57AA65EDA15E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{06D5516F-D763-47B9-88CD-57AA65EDA15E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{06D5516F-D763-47B9-88CD-57AA65EDA15E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{06D5516F-D763-47B9-88CD-57AA65EDA15E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8CAAA1A7-9544-4F82-838C-FDFAD08444B3}
+	EndGlobalSection
+EndGlobal

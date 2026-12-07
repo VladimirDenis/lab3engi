@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab3\lab3strategy\bin\Debug\net8.0\lab3strategy.exe
+C:\Users\tolik\source\repos\engilab3\lab3strategy\bin\Debug\net8.0\lab3strategy.deps.json
+C:\Users\tolik\source\repos\engilab3\lab3strategy\bin\Debug\net8.0\lab3strategy.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab3\lab3strategy\bin\Debug\net8.0\lab3strategy.dll
+C:\Users\tolik\source\repos\engilab3\lab3strategy\bin\Debug\net8.0\lab3strategy.pdb
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.dll
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\refint\lab3strategy.dll
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.pdb
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\lab3strategy.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab3\lab3strategy\obj\Debug\net8.0\ref\lab3strategy.dll

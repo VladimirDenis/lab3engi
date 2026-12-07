@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab3\lab3command\bin\Debug\net8.0\lab3command.exe
+C:\Users\tolik\source\repos\engilab3\lab3command\bin\Debug\net8.0\lab3command.deps.json
+C:\Users\tolik\source\repos\engilab3\lab3command\bin\Debug\net8.0\lab3command.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab3\lab3command\bin\Debug\net8.0\lab3command.dll
+C:\Users\tolik\source\repos\engilab3\lab3command\bin\Debug\net8.0\lab3command.pdb
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.dll
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\refint\lab3command.dll
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.pdb
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\lab3command.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab3\lab3command\obj\Debug\net8.0\ref\lab3command.dll
